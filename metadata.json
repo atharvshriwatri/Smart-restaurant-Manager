@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Desk",
+  "description": "Public interactive restaurant operations, POS, table management, QR menu, and analytics demonstration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
